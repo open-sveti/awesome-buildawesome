@@ -1,3 +1,7 @@
+---
+title: <sup style>Awesome</sup> Build Awesome (11ty)
+permalink: /buildawesome/
+---
 <h1 align="center">
   Awesome &nbsp;<img src="https://cdn.simpleicons.org/awesomelists" height="32" valign="middle">&nbsp;
   11ty / Build Awesome
