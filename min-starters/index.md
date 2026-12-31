@@ -11,7 +11,7 @@ description: |-
   Eleventy ecosystem offers a [wide variety of starters](/buildawesome/#starters).
 
   Not sure where to begin? Start with a minimal template:
-revised: 2026-04-24
+revised: 2026-12-31
 ---
 
 | Repo                                                                                                                                                                                                                                                      | Code size                                                                                                                 | Direct build dependencies                       | Custom JS <hr>                                                | Custom templates <hr>                              | Custom CSS <hr>                                             |
